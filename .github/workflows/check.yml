@@ -1,0 +1,25 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Skills, frontmatter and tool names
+        run: python3 scripts/check.py
+      - name: Plugin manifests are valid JSON
+        run: |
+          python3 -m json.tool .claude-plugin/plugin.json > /dev/null
+          python3 -m json.tool .claude-plugin/marketplace.json > /dev/null
+      - name: Installer
+        run: |
+          sh -n install.sh
+          ./install.sh --dir "$RUNNER_TEMP/skills"
+          test "$(ls "$RUNNER_TEMP/skills" | wc -l)" -eq "$(ls -d skills/*/ | wc -l)"

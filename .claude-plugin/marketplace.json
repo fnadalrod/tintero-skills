@@ -1,0 +1,13 @@
+{
+  "name": "tintero",
+  "owner": {
+    "name": "Tintero"
+  },
+  "plugins": [
+    {
+      "name": "tintero-skills",
+      "source": "./",
+      "description": "Workflows for agents connected to Tintero's MCP server: session briefing, reviews, goal planning, learned preferences, spaced repetition, source capture and research, thesis planning, continuity, argument and fact checks, study exercises and their review, syllabus outlines, a Socratic tutor, writing feedback and readability, Obsidian migration, plus quality criteria for summaries, practice exams, explanations, sheets, timelines and manuscript review."
+    }
+  ]
+}
