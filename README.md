@@ -77,7 +77,7 @@ Each `SKILL.md` includes an example request.
 /plugin install tintero-skills@tintero
 ```
 
-To update: `/plugin marketplace update tintero`. While the repository is private, Claude Code clones it with your git credentials, so you need access to it (for example a `gh auth login` session).
+To update: `/plugin marketplace update tintero`.
 
 ### With the installer (Claude Code without the plugin, Codex, Cursor or any folder)
 

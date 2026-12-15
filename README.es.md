@@ -77,7 +77,7 @@ Cada `SKILL.md` trae un ejemplo de petición.
 /plugin install tintero-skills@tintero
 ```
 
-Para actualizar: `/plugin marketplace update tintero`. Mientras el repositorio sea privado, Claude Code lo clona con tus credenciales de git, así que necesitas acceso a él (por ejemplo, con la sesión de `gh auth login`).
+Para actualizar: `/plugin marketplace update tintero`.
 
 ### Con el instalador (Claude Code sin plugin, Codex, Cursor u otra carpeta)
 
