@@ -107,6 +107,8 @@ En Tintero, abre **Configuración > Avanzado > MCP**, activa **Activar el servid
 
 ## Para quien contribuya
 
+Las contribuciones son bienvenidas. Antes de enviar una skill, comprueba que lo hace mejor que el agente solo con Tintero: cómo hacerlo, y qué hace buena una skill aquí, en [CONTRIBUTING.md](CONTRIBUTING.md) (en inglés).
+
 `catalog.txt` lista los nombres de tools y prompts del servidor MCP de Tintero. Las skills solo pueden nombrar tools que estén ahí.
 
 ```

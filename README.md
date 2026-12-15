@@ -107,6 +107,8 @@ In Tintero, open **Settings > Advanced > MCP**, turn on **Enable the MCP server*
 
 ## For contributors
 
+Contributions are welcome. Before sending a skill, test that it does better than the agent with Tintero alone: how, and what makes a good skill here, in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 `catalog.txt` lists the tool and prompt names of Tintero's MCP server. Skills may only name tools that exist there.
 
 ```
